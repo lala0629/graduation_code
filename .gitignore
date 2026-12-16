@@ -1,0 +1,10 @@
+# 忽略这个完整数据文件夹
+kt_20260131-20260701_tenants1_MATH_all-grades_part1/
+
+# 额外给你加上适合你项目的通用忽略
+*.csv
+*.xlsx
+*.zip
+__pycache__/
+.idea/
+.vscode/
